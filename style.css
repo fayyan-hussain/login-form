@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    background-color: rgb(rgb(35, 182, 47), green, blue);
+    font-family: Arial;
+    font-size: 16px;
+    color: rgb(230, 226, 215);
+    /* border: border-box; */
+    
+    
+}
+body{
+     background-image: url("./image/engine\ oil.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+/* .bod{
+    background-image: url("./image/engine\ oil.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+.form {
+    margin: 10vh auto;
+    height: 300px;
+    width: 400px;
+    background-color: rgba(161, 19, 38, 0.507);
+    color: rgb(184, 12, 12);
+    display: flex;
+    align-items: center;
+    align-content: center;
+    padding: 10px;
+   
+    
+}
+
+.t1 {
+    /* background-image: url("./image/car\ oil.png"); */
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    align-items: center;
+    align-content: center;
+    padding: 10px;
+    color: red;
+    
+}
+
+.t2 {
+    align-items: center;
+    text-align: center;
+    margin-bottom: 10px ;
+
+}
+
+.t3 {
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+
+}
+
+.t4 {
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+
+}
+
+.password-1 {
+    width: 150px;
+}
+
+.password-2 {
+    width: 450px;
+}
+
+.Email-1 {
+    width: 150px;
+}
+
+.Email-2 {
+    width: 450px;
+
+}
+
+.t5 {
+    margin: 10vh auto;
+    align-items: center;
+    text-align: center;
+    /* width: 100px; */
+    /* background-color: rgb(201, 207, 195); */
+        margin: 10px 0px;
+
+}
+
+.t6 {
+    
+    margin: 10vh auto;
+    align-items: center;
+    text-align: center;
+    /* width: 600px; */
+    margin: 10px 0px;
+
+}
